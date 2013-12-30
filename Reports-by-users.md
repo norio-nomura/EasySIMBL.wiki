@@ -1,0 +1,40 @@
+## Expected format is following:
+* EasySIMBL version
+    * OS X Version
+        * Application Version
+            * Plugin Version
+                * Notes
+
+# Working combinations reported by users.
+* EasySIMBL-1.6
+    * OS X 10.9.1 (13B42)
+         * Dock
+             * [BlackDock 0.8.0](http://cooviewerzoom.web.fc2.com/blackdock.html)
+                 * without InjectIntoDock.scpt
+         * Finder
+             * [ColorfulSidebar 1.1.2](http://cooviewerzoom.web.fc2.com/colorfulsidebar.html)
+                 * without PowerboxInjector
+         * Safari 7.0.1
+             * [SafariStand 6.0.200](https://github.com/hetima/SafariStand)
+         * [Tweetbot for Mac 1.4](https://itunes.apple.com/jp/app/tweetbot-for-twitter/id557168941?mt=12)
+             * [SyncTwitterClient 0.2](https://github.com/norio-nomura/SyncTwitterClient)
+         * [Twitter for Mac 3.0.1](https://itunes.apple.com/jp/app/twitter/id409789998?mt=12)
+             * [SimblPluginsForTwitter 1.0](https://github.com/norio-nomura/SimblPluginsForTwitter)
+             * [SyncTwitterClient 0.2](https://github.com/norio-nomura/SyncTwitterClient)
+    * OS X 10.8.5 (12F45)
+        * Finder
+            * [ColorfulSidebar 1.1.1](http://cooviewerzoom.web.fc2.com/colorfulsidebar.html)
+                * without PowerboxInjector
+        * Safari 6.1
+            * [SafariStand 6.0.200](https://github.com/hetima/SafariStand)
+    * OS X 10.7.5 (11G63)
+        * Finder
+            * [ColorfulSidebar 1.1.1](http://cooviewerzoom.web.fc2.com/colorfulsidebar.html)
+                * without PowerboxInjector
+
+# Not working combinations reported by users.
+* EasySIMBL-1.6
+    * OS X 10.9.1 (13B42)
+        * Google Chrome 31.0.1650.63
+            * [NoFavicons 1.2](https://github.com/michaelphines/NoFavicons)
+                * [Issue#12](https://github.com/norio-nomura/EasySIMBL/issues/12)
