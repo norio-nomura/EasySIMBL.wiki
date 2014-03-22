@@ -7,6 +7,9 @@
 
 # Working combinations reported by users.
 * EasySIMBL-1.6
+    * OS X 10.9.2 (13C64)
+         * Notification Center
+             * [CustomNC 1.3](https://github.com/inket/CustomNC)
     * OS X 10.9.1 (13B42)
          * Dock
              * [BlackDock 0.8.0](http://cooviewerzoom.web.fc2.com/blackdock.html)
