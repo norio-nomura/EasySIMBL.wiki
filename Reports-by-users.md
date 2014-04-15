@@ -12,6 +12,7 @@
              * [CustomNC 1.3](https://github.com/inket/CustomNC)
          * Cocoa Applications
              * [afloat](https://github.com/mailiam/afloat)
+             * [MenuBarHider](https://github.com/Crazor/MenuBarHider)
     * OS X 10.9.1 (13B42)
          * Dock
              * [BlackDock 0.8.0](http://cooviewerzoom.web.fc2.com/blackdock.html)
@@ -45,3 +46,5 @@
         * Google Chrome 31.0.1650.63
             * [NoFavicons 1.2](https://github.com/michaelphines/NoFavicons)
                 * [Issue#12](https://github.com/norio-nomura/EasySIMBL/issues/12)
+            * [MenuBarHider](https://github.com/Crazor/MenuBarHider)
+                * Same issue as above: [Issue#12](https://github.com/norio-nomura/EasySIMBL/issues/12)
