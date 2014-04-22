@@ -11,7 +11,7 @@
          * Notification Center
              * [CustomNC 1.3](https://github.com/inket/CustomNC)
          * Cocoa Applications
-             * [afloat](https://github.com/mailiam/afloat)
+             * [afloat](https://github.com/mailiam/afloat) - downloadable binary: [@vjt](https://github.com/vjt/afloat/releases/tag/v10.9)
              * [MenuBarHider](https://github.com/Crazor/MenuBarHider)
     * OS X 10.9.1 (13B42)
          * Dock
