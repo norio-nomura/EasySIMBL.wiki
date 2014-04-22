@@ -23,6 +23,7 @@
                  * without PowerboxInjector
              * [aFloat 2.4](https://github.com/millenomi/afloat/)
                  * need to compile it with xcode
+                 * downloadable binary: [@vjt](https://github.com/vjt/afloat/releases/tag/v10.9)
          * Safari 7.0.1
              * [SafariStand 6.0.200](https://github.com/hetima/SafariStand)
          * [Tweetbot for Mac 1.4](https://itunes.apple.com/jp/app/tweetbot-for-twitter/id557168941?mt=12)
