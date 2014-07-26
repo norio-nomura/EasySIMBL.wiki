@@ -7,6 +7,10 @@
 
 # Working combinations reported by users.
 * EasySIMBL-1.6
+    * OS X 10.9.4 (13E28)
+         * Terminal 2.4 (326)
+             * [terminaltabswitching v0.1.0](https://github.com/eddies/terminaltabswitching)
+                 * [downloadable binary](https://github.com/eddies/terminaltabswitching/releases/download/v0.1.0/TerminalTabSwitching.bundle.zip)
     * OS X 10.9.2 (13C64)
          * Notification Center
              * [CustomNC 1.3](https://github.com/inket/CustomNC)
