@@ -7,7 +7,7 @@
 
 # Working combinations reported by users.
 * EasySIMBL-1.6
-    * OS X 10.10 Yosemite Public Beta 4 (14A379b)
+    * OS X 10.10 Yosemite public beta 4 (14A379b)
          * Terminal 2.5 (343)
              * [MouseTerm](https://bitheap.org/mouseterm/) 1.0b1
     * OS X 10.9.4 (13E28)
