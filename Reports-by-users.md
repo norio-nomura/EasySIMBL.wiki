@@ -10,6 +10,7 @@
     * OS X 10.10.1 Yosemite
          * Spotlight 1.0
              * [SpotlightFinder 0.0.3](https://github.com/jcavar/SpotlightFinder)
+                 * [downloadable binary](https://github.com/jcavar/SpotlightFinder/releases/latest)
 * EasySIMBL-1.6
     * OS X 10.10 Yosemite public beta 4 (14A379b)
          * Terminal 2.5 (343)
