@@ -11,6 +11,11 @@
          * Spotlight 1.0
              * [SpotlightFinder 0.0.3](https://github.com/jcavar/SpotlightFinder)
                  * [downloadable binary](https://github.com/jcavar/SpotlightFinder/releases/latest)
+         * Finder
+             * [ColorfulSidebar 1.1.2](http://cooviewerzoom.web.fc2.com/colorfulsidebar.html)
+                 * without PowerboxInjector
+         * All applications
+             * [SizeWell 0.8.2](http://sizewellplugin.com/)
 * EasySIMBL-1.6
     * OS X 10.10 Yosemite public beta 4 (14A379b)
          * Terminal 2.5 (343)
